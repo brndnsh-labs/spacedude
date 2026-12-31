@@ -13,8 +13,9 @@ A cozy space-trucking game in the browser: take jobs, haul cargo between ports, 
 - `npm run dev` - dev server. Add `?new` for a new game, `?seed=123` for a new game in a known sector.
 - `npm test` - unit tests and balance guardrails (about 10 s).
 - `npm run typecheck` - `tsc --noEmit`.
+- `npm run check` - the whole gate, as CI runs it: typecheck, tests, build.
 - `npm run balance` - full bot tables, 200 games per play style (about 3 min). Run it after touching money, fuel, jobs or the map.
-- `npm run e2e` - plays the game in a real browser through `playwright-cli` (about 10 s). Run it after touching `src/main.ts`, `src/ui/` or `src/foot/`.
+- `npm run test:e2e` - plays the game in a real browser through `playwright-cli` (about 10 s). Run it after touching `src/main.ts`, `src/ui/` or `src/foot/`.
 
 ## Layout
 
@@ -43,4 +44,4 @@ A cozy space-trucking game in the browser: take jobs, haul cargo between ports, 
 
 - The dev build exposes `window.spacedude`: `state`, `walker`, `route(portId)`, and `advance(seconds)` to fast-forward. `e2e/smoke.js` shows how to drive the game with them.
 - The in-app Browser pane throttles to about one frame a second when it is not visible, so real-time flights crawl there. Use `spacedude.advance()` or `playwright-cli`, which runs at full frame rate.
-- `npm run e2e` uses Playwright's own Chromium (`playwright-cli install-browser chrome-for-testing` if it is missing). When driving `playwright-cli` by hand, pass `--browser=chromium` to `open`: its default is the Google Chrome app, which may not be installed. A git-ignored `.playwright/cli.config.json` overrides the browser for one machine.
+- `npm run test:e2e` uses Playwright's own Chromium (`playwright-cli install-browser chrome-for-testing` if it is missing). When driving `playwright-cli` by hand, pass `--browser=chromium` to `open`: its default is the Google Chrome app, which may not be installed. A git-ignored `.playwright/cli.config.json` overrides the browser for one machine.

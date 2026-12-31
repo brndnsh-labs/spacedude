@@ -1,5 +1,5 @@
 // Browser check: starts the dev server, plays the game through with playwright-cli, and reports.
-// Run with `npm run e2e`. Needs playwright-cli on the PATH (https://github.com/microsoft/playwright-cli).
+// Run with `npm run test:e2e`. Needs playwright-cli on the PATH (https://github.com/microsoft/playwright-cli).
 // The play-through itself is e2e/smoke.js.
 import { execFileSync, spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
