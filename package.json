@@ -8,8 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "test:e2e": "node scripts/e2e.mjs",
     "balance": "vitest run src/sim/balance.test.ts --mode balance --disableConsoleIntercept",
-    "e2e": "node scripts/e2e.mjs"
+    "check": "npm run typecheck && npm test && vite build"
   },
   "devDependencies": {
     "@fontsource/pixelify-sans": "^5.3.0",
@@ -17,5 +18,8 @@
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
     "vitest": "^5.1.0"
+  },
+  "allowScripts": {
+    "fsevents": false
   }
 }

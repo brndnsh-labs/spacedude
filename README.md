@@ -29,5 +29,5 @@ You can't lose. Fuel goes on a tab when you're broke, the helm warns you before 
 - `src/flight/` draws the pixel-art flight view.
 - `src/foot/` is walking around: the ship's deck and station rooms as tile maps, with their art.
 - `src/ui/` is the amber terminal screens and the HUD.
-- `e2e/` and `scripts/` are the browser check: `npm run e2e` plays the game through in a real browser. It needs [playwright-cli](https://github.com/microsoft/playwright-cli) installed.
+- `e2e/` and `scripts/` are the browser check: `npm run test:e2e` plays the game through in a real browser. It needs [playwright-cli](https://github.com/microsoft/playwright-cli) installed.
 - `mockups/` holds the art-style explorations the look was chosen from.
